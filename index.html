@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Craftopia | Handmade & AI-Powered Customized Gifts</title>
+
+<meta name="description" content="Discover handmade gifts, personalized products, artisan crafts and AI-powered custom designs at Craftopia.">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#FFFDF8;
+color:#333;
+}
+
+header{
+background:#8B5E3C;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:white;
+}
+
+.logo span{
+color:#FFD700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:url('banimg.avif') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.55);
+padding:40px;
+border-radius:15px;
+color:white;
+max-width:700px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.btn{
+background:#E67E22;
+padding:12px 28px;
+color:white;
+text-decoration:none;
+border-radius:30px;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#8B5E3C;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+color:#8B5E3C;
+margin-bottom:10px;
+}
+
+.ai-section{
+background:#F4E7D3;
+text-align:center;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.feature{
+background:white;
+padding:25px;
+border-radius:15px;
+}
+
+.banner{
+height:450px;
+background:url('https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=1600') center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.banner h2{
+background:rgba(0,0,0,.6);
+color:white;
+padding:20px 40px;
+font-size:40px;
+border-radius:10px;
+}
+
+.video-section{
+text-align:center;
+}
+
+video{
+width:100%;
+max-width:900px;
+border-radius:15px;
+}
+
+footer{
+background:#8B5E3C;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+/* Cart styles */
+#cart-btn{
+	cursor:pointer;
+	background:#FFD700;
+	color:#8B5E3C;
+	border-radius:30px;
+	padding:8px 16px;
+	margin-left:20px;
+}
+.cart-panel{
+	position:fixed;
+	right:20px;
+	top:80px;
+	width:320px;
+	max-height:70vh;
+	background:white;
+	border-radius:10px;
+	box-shadow:0 10px 30px rgba(0,0,0,.2);
+	padding:15px;
+	overflow:auto;
+	z-index:2000;
+}
+.cart-panel.hidden{display:none}
+.cart-item{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee}
+.remove-item{background:#e74c3c;color:white;border:none;padding:6px 10px;border-radius:6px;cursor:pointer}
+.clear-cart{background:#8B5E3C;color:white;border:none;padding:8px 12px;border-radius:8px;cursor:pointer;margin-top:10px;width:100%}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">🎨 <span>Craftopia</span></div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="categories.html">Categories</a>
+<a href="artisans.html">Artisans</a>
+<a href="stories.html">Stories</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div id="cart-btn">Cart (<span id="cart-count">0</span>)</div>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Crafting Memories Through Handmade Excellence</h1>
+
+<p>Where Handmade Creativity Meets AI Innovation</p>
+
+<a href="categories.html" class="btn">Shop Now</a>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">Featured Categories</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="handmade2.jpg">
+<div class="card-content">
+<h3>Handmade Paintings</h3>
+<p>Unique artwork crafted by talented artists.</p>
+<button class="add-to-cart btn" data-name="Handmade Paintings" data-price="499">Add to cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="person2.jpg">
+<div class="card-content">
+<h3>Personalized Gifts</h3>
+<p>Custom gifts made specially for your loved ones.</p>
+<button class="add-to-cart btn" data-name="Personalized Gifts" data-price="699">Add to cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800">
+<div class="card-content">
+<h3>Home Decor</h3>
+<p>Creative decor items for modern homes.</p>
+<button class="add-to-cart btn" data-name="Home Decor" data-price="299">Add to cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="hdjw.jpg">
+<div class="card-content">
+<h3>Handmade Jewelry</h3>
+<p>Elegant handcrafted accessories and ornaments.</p>
+<button class="add-to-cart btn" data-name="Handmade Jewelry" data-price="799">Add to cart</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Cart panel -->
+<div id="cart-panel" class="cart-panel hidden">
+	<h3>Your Cart</h3>
+	<div id="cart-items"></div>
+	<p id="cart-empty" style="text-align:center;color:#666;margin-top:10px;">Cart is empty</p>
+	<button id="clear-cart" class="clear-cart">Clear Cart</button>
+</div>
+
+<script>
+	(function(){
+		const cartKey = 'craftopia_cart';
+		const cart = JSON.parse(localStorage.getItem(cartKey) || '[]');
+		const cartCountEl = document.getElementById('cart-count');
+		const cartPanel = document.getElementById('cart-panel');
+		const cartItemsEl = document.getElementById('cart-items');
+		const cartEmptyEl = document.getElementById('cart-empty');
+
+		function save(){ localStorage.setItem(cartKey, JSON.stringify(cart)); }
+		function updateCount(){ cartCountEl.textContent = cart.length; }
+		function render(){
+			cartItemsEl.innerHTML = '';
+			if(cart.length === 0){ cartEmptyEl.style.display = 'block'; } else { cartEmptyEl.style.display = 'none'; }
+			cart.forEach((it, idx)=>{
+				const div = document.createElement('div'); div.className = 'cart-item';
+				div.innerHTML = `<div>${it.name} <small style="color:#666;display:block;font-size:12px">₹${it.price}</small></div><div><button class="remove-item" data-index="${idx}">Remove</button></div>`;
+				cartItemsEl.appendChild(div);
+			});
+			updateCount();
+		}
+
+		document.querySelectorAll('.add-to-cart').forEach(btn=>{
+			btn.addEventListener('click', ()=>{
+				const name = btn.dataset.name || btn.closest('.card').querySelector('h3').innerText;
+				const price = parseFloat(btn.dataset.price || '0');
+				cart.push({name, price}); save(); render();
+			});
+		});
+
+		document.getElementById('cart-btn').addEventListener('click', ()=>{
+			cartPanel.classList.toggle('hidden');
+		});
+
+		cartItemsEl.addEventListener('click', e=>{
+			if(e.target.classList.contains('remove-item')){
+				const i = parseInt(e.target.dataset.index, 10);
+				if(!isNaN(i)) { cart.splice(i,1); save(); render(); }
+			}
+		});
+
+		document.getElementById('clear-cart').addEventListener('click', ()=>{
+			cart.splice(0, cart.length); save(); render();
+		});
+
+		render();
+	})();
+</script>
+
+<section class="section ai-section">
+
+<h2 class="section-title">AI Powered Features</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>🤖 AI Gift Recommendation</h3>
+<p>Find perfect gifts based on personality and occasion.</p>
+</div>
+
+<div class="feature">
+<h3>🎨 AI Design Generator</h3>
+<p>Create unique mug, frame and artwork designs instantly.</p>
+</div>
+
+<div class="feature">
+<h3>📱 AR Product Preview</h3>
+<p>Visualize products before purchasing.</p>
+</div>
+
+<div class="feature">
+<h3>📖 Artisan Story QR</h3>
+<p>Learn the story behind every handmade product.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="banner">
+<h2>Meet The Creative Artisans</h2>
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Featured Artisans</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="handpaint.jpeg">
+<div class="card-content">
+<h3>Priya Sharma</h3>
+<p>Expert Handmade Painting Artist.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="wood.jpeg">
+<div class="card-content">
+<h3>Rahul Verma</h3>
+<p>Woodcraft & Decorative Items Specialist.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="resin2.jpeg">
+<div class="card-content">
+<h3>Sneha Patil</h3>
+<p>Resin Art & Handmade Decor Creator.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section video-section">
+
+<h2 class="section-title">Behind Every Craft</h2>
+
+<img src="img3.webp"
+style="width:100%;max-width:900px;border-radius:15px;">
+
+<p style="margin-top:20px;">
+Discover the journey, passion and creativity behind every handmade masterpiece.
+</p>
+
+</section>
+
+<footer>
+<h3>Craftopia</h3>
+<p>Handmade • Customized • AI Inspired</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Craftopia | Artisans</title>
+<meta name="description" content="Meet the artisans behind Craftopia's handmade gifts, decor and custom products.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{background:#FFFDF8;color:#333;}
+header{background:#8B5E3C;padding:15px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;}
+.logo{font-size:32px;font-weight:bold;color:white;}
+.logo span{color:#FFD700;}
+nav a{color:white;text-decoration:none;margin-left:20px;font-weight:500;}
+/* Cart styles */
+#cart-btn{cursor:pointer;background:#FFD700;color:#8B5E3C;border-radius:30px;padding:8px 16px;margin-left:20px;font-weight:bold;}
+#cart-btn:hover{background:#FFC700;}
+.cart-panel{position:fixed;right:20px;top:80px;width:350px;max-height:75vh;background:white;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:15px;overflow-y:auto;z-index:2000;border:2px solid #8B5E3C;}
+.cart-panel.hidden{display:none}
+.cart-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;border-bottom:2px solid #8B5E3C;padding-bottom:10px;}
+.cart-item{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #eee;}
+.cart-item-image{width:60px;height:60px;border-radius:8px;object-fit:cover;border:1px solid #ddd;}
+.cart-item-content{flex:1;}
+.cart-item-name{font-weight:bold;color:#8B5E3C;margin-bottom:4px;}
+.cart-item-price{color:#666;font-size:12px;}
+.remove-item{background:#e74c3c;color:white;border:none;padding:4px 8px;border-radius:4px;cursor:pointer;font-size:12px;}
+.clear-cart{background:#8B5E3C;color:white;border:none;padding:8px 12px;border-radius:8px;cursor:pointer;margin-top:10px;width:100%;}
+.cart-empty{text-align:center;color:#666;margin:15px 0;}
+.cart-total{font-weight:bold;margin-top:10px;padding-top:10px;border-top:1px solid #eee;}
+.section{padding:80px 8%;}
+.section-title{text-align:center;font-size:40px;margin-bottom:50px;color:#8B5E3C;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.1);transition:.3s;}
+.card:hover{transform:translateY(-8px);}
+.card img{width:100%;height:280px;object-fit:cover;}
+.card-content{padding:20px;}
+.card h3{color:#8B5E3C;margin-bottom:10px;}
+.card p{line-height:1.6;}
+.profile{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;}
+.profile img{width:100%;border-radius:15px;box-shadow:0 10px 20px rgba(0,0,0,.1);}
+.profile-text{padding:20px;background:#F4E7D3;border-radius:15px;}
+.footer{background:#8B5E3C;color:white;text-align:center;padding:30px;margin-top:50px;}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🎨 <span>Craftopia</span></div>
+<nav>
+<a href="index.html">Home</a>
+<a href="categories.html">Categories</a>
+<a href="artisans.html">Artisans</a>
+<a href="stories.html">Stories</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<section class="section">
+<h2 class="section-title">Meet Our Artisans</h2>
+<p style="text-align:center;max-width:760px;margin:0 auto 40px;line-height:1.8;">
+Craftopia brings together skilled makers who transform tradition, sustainability and modern design into handcrafted treasures.
+</p>
+<div class="cards">
+<div class="card">
+<img src="handpaint.jpeg">
+<div class="card-content">
+<h3>Priya Sharma</h3>
+<p>Hand-painted art specialist blending color, texture and Indian craft traditions into unique wall pieces.</p>
+</div>
+</div>
+<div class="card">
+<img src="wood.jpeg">
+<div class="card-content">
+<h3>Rahul Verma</h3>
+<p>Woodcraft expert creating bespoke decor, furniture accents and gift boxes with warm, earthy tones.</p>
+</div>
+</div>
+<div class="card">
+<img src="resin2.jpeg">
+<div class="card-content">
+<h3>Sneha Patil</h3>
+<p>Resin art designer known for elegant home accessories, jewelry and personalized keepsakes.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" style="background:#F4E7D3;">
+<div class="profile">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1200" alt="Artisan at work">
+<div class="profile-text">
+<h3>Crafting with Passion</h3>
+<p>Each Craftopia artisan combines decades of skill with thoughtful materials. From selecting the finest fabrics to hand-finishing every detail, their work celebrates authenticity and personal connection.</p>
+<p>When you choose Craftopia, you support independent makers and bring home a story that is hand-shaped, unforgettable and truly one-of-a-kind.</p>
+</div>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title">Quick Navigation</h2>
+<div style="text-align:center;">
+<a href="categories.html" style="text-decoration:none;color:#8B5E3C;font-weight:600;margin:0 12px;">Categories</a>
+<a href="stories.html" style="text-decoration:none;color:#8B5E3C;font-weight:600;margin:0 12px;">Stories</a>
+<a href="contact.html" style="text-decoration:none;color:#8B5E3C;font-weight:600;margin:0 12px;">Contact</a>
+</div>
+</section>
+<footer class="footer">
+<h3>Craftopia</h3>
+<p>Handmade • Customized • AI Inspired</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+</body>
+</html>
